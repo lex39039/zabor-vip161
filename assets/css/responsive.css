@@ -1,0 +1,534 @@
+/* ==========================================================================
+   Zabor-Vorota 161 — responsive layer (mobile-first overrides on desktop base)
+   Breakpoints: 1199 / 991 / 767 / 575 / 379
+   ========================================================================== */
+
+/* ---------- <= 1199px : compact desktop ---------- */
+@media (max-width: 1199px) {
+  :root {
+    --header-h: 70px;
+  }
+
+  .header-inner {
+    gap: 16px;
+  }
+
+  .nav-link {
+    padding: 9px 9px;
+    font-size: 14px;
+  }
+
+  .header-phone {
+    display: none;
+  }
+
+  .btn-max {
+    padding: 6px 12px 6px 6px;
+  }
+
+  .btn-max__icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .btn-max__text b {
+    font-size: 13.5px;
+  }
+
+  .btn-max__text small {
+    display: none;
+  }
+
+  .hero__grid {
+    gap: 32px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.3fr 1fr 1fr;
+  }
+
+  .footer-col--contacts {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ---------- <= 991px : tablet / mobile navigation ---------- */
+@media (max-width: 991px) {
+  :root {
+    --header-h: 66px;
+  }
+
+  body.is-nav-open {
+    overflow: hidden;
+  }
+
+  .header-inner {
+    justify-content: space-between;
+    gap: 10px;
+    min-width: 0;
+  }
+
+  .logo {
+    min-width: 0;
+  }
+
+  .logo__text {
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .logo__text b {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .header-actions {
+    min-width: 0;
+  }
+
+  .burger {
+    display: inline-flex;
+    flex: none;
+  }
+
+  /* Off-canvas navigation panel */
+  .main-nav {
+    position: fixed;
+    top: var(--header-h);
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 95;
+    display: block;
+    overflow-y: auto;
+    padding: 16px var(--gutter) 40px;
+    border-top: 1px solid var(--c-border);
+    background: #fff;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: opacity var(--t) var(--ease), transform var(--t) var(--ease),
+      visibility var(--t) var(--ease);
+  }
+
+  .main-nav.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+  }
+
+  .nav-link {
+    width: 100%;
+    justify-content: space-between;
+    padding: 14px 12px;
+    border-radius: 12px;
+    font-size: 16.5px;
+  }
+
+  .has-dropdown > .nav-link::after {
+    margin-left: auto;
+  }
+
+  .has-dropdown.is-open > .nav-link::after {
+    transform: rotate(225deg) translateY(-2px);
+  }
+
+  /* Dropdown becomes an accordion inside the panel */
+  .dropdown {
+    position: static;
+    display: none;
+    min-width: 0;
+    margin: 4px 0 8px;
+    padding: 8px;
+    border-radius: 12px;
+    background: var(--c-bg-soft);
+    box-shadow: none;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  .has-dropdown.is-open > .dropdown {
+    display: block;
+  }
+
+  .dropdown a {
+    background: #fff;
+    margin-bottom: 4px;
+  }
+
+  .dropdown a:last-child {
+    margin-bottom: 0;
+  }
+
+  .nav-extra {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 18px;
+    padding-top: 18px;
+    border-top: 1px solid var(--c-border);
+  }
+
+  .nav-extra .nav-phone {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+    color: var(--c-dark);
+    text-decoration: none;
+  }
+
+  .nav-extra .nav-phone b {
+    font-size: 20px;
+    font-weight: 800;
+  }
+
+  .nav-extra .nav-phone span {
+    font-size: 12.5px;
+    color: var(--c-muted);
+  }
+
+  .nav-extra .btn-max {
+    justify-content: flex-start;
+    padding: 10px 14px 10px 10px;
+  }
+
+  .nav-extra .btn-max__text small {
+    display: block;
+  }
+
+  /* Layout collapse */
+  .hero__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__media .media-frame {
+    aspect-ratio: 16 / 10;
+  }
+
+  .hero__badge {
+    left: 12px;
+    bottom: 12px;
+  }
+
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .calc__body {
+    grid-template-columns: 1fr;
+  }
+
+  .calc__visual {
+    border-top: 1px solid var(--c-border);
+    border-left: none;
+  }
+
+  .partner-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .article-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .article-hero .media-frame {
+    aspect-ratio: 16 / 10;
+  }
+
+  .geo__priority {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-band {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-col--contacts {
+    grid-column: auto;
+  }
+}
+
+/* ---------- <= 767px : phones ---------- */
+@media (max-width: 767px) {
+  :root {
+    --gutter: 16px;
+  }
+
+  body {
+    font-size: 15.5px;
+    overflow-x: hidden;
+  }
+
+  /* On phones the header keeps only logo + burger */
+  .header-actions > .btn--cta {
+    display: none;
+  }
+
+  .logo__text b {
+    font-size: 15px;
+  }
+
+  .logo__mark {
+    width: 40px;
+    height: 40px;
+  }
+
+  .section {
+    padding-block: clamp(34px, 7vw, 48px);
+  }
+
+  .hero {
+    padding-block: 26px 34px;
+  }
+
+  .hero__actions .btn {
+    flex: 1 1 100%;
+  }
+
+  .hero__stats {
+    gap: 12px 22px;
+    margin-top: 24px;
+    padding-top: 18px;
+  }
+
+  .hero__stats b {
+    font-size: 20px;
+  }
+
+  .section-actions .btn {
+    flex: 1 1 100%;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .article-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .partner-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Calculator: swipeable tabs */
+  .calc__head {
+    padding: 18px 18px;
+  }
+
+  .calc__form {
+    padding: 18px 16px;
+    gap: 18px;
+  }
+
+  .calc__visual {
+    padding: 18px 16px;
+  }
+
+  .calc-tabs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(84px, 1fr));
+    gap: 8px;
+    overflow: visible;
+    padding-bottom: 0;
+  }
+
+  .calc-tab {
+    min-width: 0;
+    padding: 9px 4px;
+    font-size: 10.5px;
+  }
+
+  .form__row {
+    grid-template-columns: 1fr;
+  }
+
+  .modal {
+    padding: 12px;
+  }
+
+  .modal__dialog {
+    max-height: calc(100vh - 24px);
+  }
+
+  .modal__head,
+  .modal__body {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .model-specs {
+    grid-template-columns: 1fr;
+    gap: 2px 0;
+  }
+
+  .model-specs dt {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-top: 8px;
+  }
+
+  .spec-table {
+    min-width: 560px;
+    font-size: 13.5px;
+  }
+
+  .spec-table th,
+  .spec-table td {
+    padding: 10px 12px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  /* Floating MAX becomes a round icon button */
+  .max-float {
+    right: 14px;
+    bottom: 14px;
+    padding: 13px;
+    border-radius: 50%;
+  }
+
+  .max-float__label {
+    display: none;
+  }
+
+  .max-float svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .cta-band__actions {
+    width: 100%;
+  }
+
+  .cta-band__actions .btn {
+    flex: 1 1 100%;
+  }
+}
+
+/* ---------- <= 575px : small phones ---------- */
+@media (max-width: 575px) {
+  .logo__mark {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+  }
+
+  .logo__text b {
+    font-size: 15.5px;
+  }
+
+  .logo__text span {
+    font-size: 10.5px;
+  }
+
+  .btn-max__text b {
+    font-size: 13px;
+  }
+
+  .burger {
+    padding: 8px 10px;
+  }
+
+  .burger__label {
+    font-size: 12px;
+  }
+
+  .geo-cities {
+    columns: 1;
+  }
+
+  .geo-card {
+    padding: 16px;
+  }
+
+  .page-hero__chips li {
+    font-size: 12px;
+    padding: 5px 10px;
+  }
+
+  .model-card__foot {
+    flex-wrap: wrap;
+  }
+
+  .calc-result {
+    padding: 16px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .modal__head h3 {
+    font-size: 17px;
+  }
+
+  .model-price-big {
+    font-size: 22px;
+  }
+}
+
+/* ---------- <= 379px : very small screens ---------- */
+@media (max-width: 379px) {
+  .logo__text span {
+    display: none;
+  }
+
+  .logo__text b {
+    font-size: 14.5px;
+  }
+
+  .logo__mark {
+    width: 38px;
+    height: 38px;
+  }
+
+  .btn-max {
+    padding: 5px 8px 5px 5px;
+  }
+
+  .btn-max__icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .btn-max__text b {
+    font-size: 12px;
+  }
+
+  .burger {
+    gap: 6px;
+    padding: 7px 9px;
+  }
+
+  .burger__label {
+    display: none;
+  }
+
+  .hero__badge {
+    display: none;
+  }
+}

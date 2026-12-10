@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1E3F32">
+
+  <title>Калькулятор забора онлайн — рассчитать стоимость за 1 минуту | Заборы-Ворота 161</title>
+  <meta name="description" content="Онлайн-калькулятор забора: длина 5–200 м, высота 0,5–3,5 м, 6 категорий и 27 моделей. Считаем площадь, секции по 2,5 м, количество столбов и стоимость комплектующих с монтажом по ЮФО.">
+  <link rel="canonical" href="https://zabor-vorota161.ru/calculator.html">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Заборы-Ворота 161">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Калькулятор забора — расчёт стоимости за 1 минуту">
+  <meta property="og:description" content="6 категорий, 27 моделей, цвета RAL, калитка и ворота. Итог — смета комплектующих и заявка на бесплатный замер.">
+  <meta property="og:url" content="https://zabor-vorota161.ru/calculator.html">
+  <meta property="og:image" content="https://zabor-vorota161.ru/assets/img/hero/hero-fence.jpg">
+  <meta property="og:image:alt" content="Схема секции забора с размерами в калькуляторе">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://zabor-vorota161.ru/#organization",
+    "name": "Заборы-Ворота 161",
+    "url": "https://zabor-vorota161.ru/",
+    "telephone": "+79110743258",
+    "foundingDate": "2019",
+    "areaServed": [
+      { "@type": "AdministrativeArea", "name": "Ростовская область" },
+      { "@type": "AdministrativeArea", "name": "Краснодарский край" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://zabor-vorota161.ru/" },
+      { "@type": "ListItem", "position": 2, "name": "Калькулятор забора", "item": "https://zabor-vorota161.ru/calculator.html" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Как калькулятор считает количество столбов?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Стандартный пролёт секции — 2,5 м. Число секций равно длине забора, делённой на 2,5 и округлённой вверх, а столбов на один больше: крайние столбы держат первую и последнюю секции. Для длины 40 м это 16 секций и 17 столбов."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Что входит в итоговую сумму калькулятора?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Площадь забора (длина × высота), умноженная на цену выбранной модели за 1 м², плюс отмеченные опции: калитка, распашные или откатные ворота. Это стоимость комплектующих без монтажа, замера и доставки."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Почему цена указана за м², а не за погонный метр?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Цена за м² позволяет сравнить материалы разной высоты: забор 2,0 и 2,5 м из одной модели отличается по площади, а не по длине. Погонные метры считаем отдельно — длина участка в поле «Длина забора»."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Можно ли рассчитать забор на участке с перепадом высот?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Калькулятор считает ровный участок. Перепады, лестничный монтаж, объезд деревьев и грунты с камнем инженер замеряет на месте и фиксирует в смете — на этом этапе цена не меняется без вашего согласия."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Насколько точен расчёт и можно ли его сохранить?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Расчёт точен по материалу в пределах прайса на день просмотра. Нажатие «Отправить расчёт на бесплатный замер» сохраняет смету в браузере и открывает форму заявки — менеджер сверяет её с ценами на момент замера."
+        }
+      }
+    ]
+  }
+  </script>
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+      (function(m,e,t,r,i,k,a){
+          m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+          m[i].l=1*new Date();
+          for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+          k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+      })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114996666', 'ym');
+
+      ym(114996666, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/114996666" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <!-- /Yandex.Metrika counter -->
+</head>
+<body>
+
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="/" aria-label="Заборы-Ворота 161 — на главную">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 21V6.5L8 4v17"></path>
+          <path d="M20 21V6.5L16 4v17"></path>
+          <path d="M4 10h16M4 14h16M4 18h16"></path>
+        </svg>
+      </span>
+      <span class="logo__text">
+        <b>Заборы-Ворота 161</b>
+        <span>ЮФО · Ростов · Краснодар</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Основная навигация">
+      <ul class="nav-list">
+        <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+        <li class="nav-item has-dropdown">
+          <a class="nav-link" href="catalog.html" aria-haspopup="true">Каталог заборов</a>
+          <ul class="dropdown">
+            <li>
+              <a href="3d-setka.html">
+                <span class="dropdown__row"><span>3D-сетка (Гиттер)</span><span class="dropdown__price">от 850 ₽/м²</span></span>
+                <small>3, 4 и 5 мм · оцинковка и полимер RAL</small>
+              </a>
+            </li>
+            <li>
+              <a href="zabor-zhalyuzi.html">
+                <span class="dropdown__row"><span>Заборы-жалюзи</span><span class="dropdown__price">от 2 400 ₽/м²</span></span>
+                <small>Стандарт, Гамма, Виола, Токио, Твинго</small>
+              </a>
+            </li>
+            <li>
+              <a href="rancho-i-linearnye.html">
+                <span class="dropdown__row"><span>Ранчо и линеарные</span><span class="dropdown__price">от 2 950 ₽/м²</span></span>
+                <small>Техас, Шахматка, сплошные панели</small>
+              </a>
+            </li>
+            <li>
+              <a href="zabor-dpk.html">
+                <span class="dropdown__row"><span>Заборы из ДПК</span><span class="dropdown__price">от 2 600 ₽/м²</span></span>
+                <small>Штакетник, плетёнка, глухие секции</small>
+              </a>
+            </li>
+            <li>
+              <a href="metallokompozit.html">
+                <span class="dropdown__row"><span>Заборы из МПК</span><span class="dropdown__price">от 3 100 ₽/м²</span></span>
+                <small>Классик и двусторонние панели</small>
+              </a>
+            </li>
+          </ul>
+        </li>
+        <li class="nav-item is-current"><a class="nav-link" href="calculator.html" aria-current="page">Калькулятор</a></li>
+        <li class="nav-item"><a class="nav-link" href="portfolio.html">Наши работы</a></li>
+        <li class="nav-item"><a class="nav-link" href="articles.html">Статьи</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+      </ul>
+
+      <div class="nav-extra">
+        <a class="nav-phone" href="tel:+79110743258">
+          <b>8 (911) 074-32-58</b>
+          <span>Ежедневно 8:00–20:00 · бесплатный замер</span>
+        </a>
+        <a class="btn btn--cta" href="calculator.html">Рассчитать стоимость</a>
+        <a class="btn-max" href="https://max.ru/u/f9LHodD0cOK7oEsqHyUkn5okw9fewLmfVypkTKyVMCfaS4WWA32MJrAMAd4" target="_blank" rel="noopener">
+          <span class="btn-max__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+          </span>
+          <span class="btn-max__text">
+            <b>Свяжитесь для бесплатного замера</b>
+            <small>MAX · 8 (911) 074-32-58</small>
+          </span>
+        </a>
+      </div>
+    </nav>
+
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+79110743258">
+        <b>8 (911) 074-32-58</b>
+        <span>Бесплатный замер по ЮФО</span>
+      </a>
+      <a class="btn btn--cta btn--sm" href="calculator.html">Рассчитать</a>
+      <button class="burger" type="button" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+        <span class="burger__lines" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="burger__label">Меню</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <nav class="breadcrumbs container" aria-label="Хлебные крошки">
+    <ol>
+      <li><a href="/">Главная</a></li>
+      <li><span aria-current="page">Калькулятор забора</span></li>
+    </ol>
+  </nav>
+
+  <!-- ================= PAGE HERO ================= -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Онлайн-расчёт · без регистрации</span>
+      <h1>Калькулятор забора: стоимость за 1 минуту</h1>
+      <p class="page-hero__lead">
+        Выберите категорию и модель, укажите длину и высоту, цвет RAL и нужные опции.
+        Калькулятор посчитает площадь, число секций и столбов, стоимость комплектующих
+        и покажет схему секции. Итог можно сразу отправить на бесплатный замер.
+      </p>
+      <ul class="page-hero__chips">
+        <li>6 категорий, 27 моделей</li>
+        <li>Длина 5–200 м</li>
+        <li>Высота 0,5–3,5 м</li>
+        <li>Пролёт секции 2,5 м</li>
+        <li>5 цветов RAL и «под дерево»</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= CALCULATOR ================= -->
+  <section class="section" id="calculator">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Шаг 1 — 6</span>
+        <h2>Рассчитайте забор прямо сейчас</h2>
+        <p class="section-sub">
+          Все цены — за 1 м² комплектующих без монтажа. Калитка и ворота добавляются
+          фиксированными суммами за штуку. Расчёт работает без интернета после загрузки страницы.
+        </p>
+      </div>
+
+      <div class="calc" data-calculator></div>
+
+      <p class="price-note">
+        Нужно сравнить материалы? Откройте категорию сразу с нужным прайсом:
+        <a href="calculator.html?category=3d">3D-сетка</a>,
+        <a href="calculator.html?category=zhalyuzi">жалюзи</a>,
+        <a href="calculator.html?category=rancho">ранчо и линеарные</a>,
+        <a href="calculator.html?category=dpk">ДПК</a>,
+        <a href="calculator.html?category=mpk">МПК</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= HOW IT COUNTS ================= -->
+  <section class="section section--soft">
+    <div class="container">
+      <div class="section-head">
+        <h2>Как формируется сумма</h2>
+        <p class="section-sub">
+          Расчёт прозрачный: каждая строка сметы получается из ваших размеров и цены модели.
+          Ниже — формулы, по которым работает калькулятор.
+        </p>
+      </div>
+
+      <ol class="steps">
+        <li class="step">
+          <span class="step__num">1</span>
+          <h3>Площадь забора</h3>
+          <p>Длина умножается на высоту: 40 м × 2,0 м = 80 м². Это база для стоимости материала.</p>
+        </li>
+        <li class="step">
+          <span class="step__num">2</span>
+          <h3>Секции по 2,5 м</h3>
+          <p>Длина делится на пролёт 2,5 м и округляется вверх: 40 м — это 16 секций, 41 м — уже 17.</p>
+        </li>
+        <li class="step">
+          <span class="step__num">3</span>
+          <h3>Столбы с запасом</h3>
+          <p>Столбов на один больше, чем секций: крайние держат первую и последнюю секции. 16 секций — 17 столбов.</p>
+        </li>
+        <li class="step">
+          <span class="step__num">4</span>
+          <h3>Материал и опции</h3>
+          <p>Площадь × цена модели за м², плюс калитка 14 500 ₽, распашные ворота 34 000 ₽ или откатные 48 000 ₽.</p>
+        </li>
+      </ol>
+
+      <div class="table-wrap" style="margin-top:26px">
+        <table class="spec-table">
+          <caption>Что входит в расчёт калькулятора и что считается отдельно</caption>
+          <thead>
+            <tr>
+              <th scope="col">Уже в смете калькулятора</th>
+              <th scope="col">Считаем после замера</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Материал секций</th>
+              <td>Площадь × цена модели за 1 м²</td>
+            </tr>
+            <tr>
+              <th scope="row">Секции и столбы</th>
+              <td>Число секций по 2,5 м и столбов к ним</td>
+            </tr>
+            <tr>
+              <th scope="row">Калитка и ворота</th>
+              <td>Отмеченные опции фиксированной стоимостью</td>
+            </tr>
+            <tr>
+              <th scope="row">Цвет</th>
+              <td>Полимерное покрытие RAL без наценки за оттенок</td>
+            </tr>
+            <tr>
+              <th scope="row">Монтаж</th>
+              <td>Грунт, рельеф, глубина бетонирования, подъезд техники</td>
+            </tr>
+            <tr>
+              <th scope="row">Доставка</th>
+              <td>Расстояние от Ростова-на-Дону до объекта</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="price-note" style="margin-top:14px">
+        Калькулятор показывает стоимость комплектующих без монтажа. Итог по материалу
+        на этой странице и итог в договоре после бесплатного замера могут отличаться
+        из-за цены металла на дату заказа — фиксируем её в договоре.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= PRICES BY CATEGORY ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>С чего начать: категории и стартовые цены</h2>
+        <p class="section-sub">
+          Если ещё не выбрали материал — откройте категорию и сравните характеристики.
+          Ссылки открывают калькулятор сразу с этой категорией.
+        </p>
+      </div>
+
+      <div class="table-wrap">
+        <table class="spec-table">
+          <caption>Категории заборов: цена от, продуваемость и срок службы</caption>
+          <thead>
+            <tr>
+              <th scope="col">Категория</th>
+              <th scope="col">Цена от</th>
+              <th scope="col">Приватность</th>
+              <th scope="col">Срок службы</th>
+              <th scope="col">Расчёт</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><a href="3d-setka.html">3D-сетка (Гиттер)</a></th>
+              <td>850 ₽/м²</td>
+              <td>Открытый забор</td>
+              <td>20–30 лет</td>
+              <td><a href="calculator.html?category=3d">Открыть в калькуляторе</a></td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="zabor-zhalyuzi.html">Заборы-жалюзи</a></th>
+              <td>2 400 ₽/м²</td>
+              <td>Средняя, продуваемость 35–50%</td>
+              <td>15–30 лет</td>
+              <td><a href="calculator.html?category=zhalyuzi">Открыть в калькуляторе</a></td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="rancho-i-linearnye.html">Ранчо и линеарные</a></th>
+              <td>2 950 ₽/м²</td>
+              <td>От просвета 40% до глухого</td>
+              <td>20–25 лет</td>
+              <td><a href="calculator.html?category=rancho">Открыть в калькуляторе</a></td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="zabor-dpk.html">Заборы из ДПК</a></th>
+              <td>2 600 ₽/м²</td>
+              <td>От штакетника до глухого</td>
+              <td>20–25 лет</td>
+              <td><a href="calculator.html?category=dpk">Открыть в калькуляторе</a></td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="metallokompozit.html">Заборы из МПК</a></th>
+              <td>3 100 ₽/м²</td>
+              <td>Глухой забор</td>
+              <td>20–30 лет</td>
+              <td><a href="calculator.html?category=mpk">Открыть в калькуляторе</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="section-actions">
+        <a class="btn btn--dark" href="catalog.html">Весь каталог и сравнение</a>
+        <a class="btn btn--outline" href="portfolio.html">Как это выглядит на объектах</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section section--soft" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Вопрос — ответ</span>
+        <h2>Вопросы о расчёте стоимости забора</h2>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>Как калькулятор считает количество столбов?</summary>
+          <div class="faq__answer">
+            <p>Стандартный пролёт секции — 2,5 м. Число секций равно длине забора, делённой на 2,5 и округлённой вверх, а столбов на один больше: крайние столбы держат первую и последнюю секции.</p>
+            <p>Для длины 40 м это 16 секций и 17 столбов.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Что входит в итоговую сумму калькулятора?</summary>
+          <div class="faq__answer">
+            <p>Площадь забора (длина × высота), умноженная на цену выбранной модели за 1 м², плюс отмеченные опции: калитка, распашные или откатные ворота.</p>
+            <p>Это стоимость комплектующих без монтажа, замера и доставки.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Почему цена указана за м², а не за погонный метр?</summary>
+          <div class="faq__answer">
+            <p>Цена за м² позволяет сравнить материалы разной высоты: забор 2,0 и 2,5 м из одной модели отличается по площади, а не по длине. Погонные метры считаем отдельно — длина участка в поле «Длина забора».</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Можно ли рассчитать забор на участке с перепадом высот?</summary>
+          <div class="faq__answer">
+            <p>Калькулятор считает ровный участок. Перепады, лестничный монтаж, объезд деревьев и грунты с камнем инженер замеряет на месте и фиксирует в смете — на этом этапе цена не меняется без вашего согласия.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Насколько точен расчёт и можно ли его сохранить?</summary>
+          <div class="faq__answer">
+            <p>Расчёт точен по материалу в пределах прайса на день просмотра.</p>
+            <p>Нажатие «Отправить расчёт на бесплатный замер» сохраняет смету в браузере и открывает форму заявки — менеджер сверяет её с ценами на момент замера.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>Проверьте расчёт с инженером</h2>
+          <p>Пришлите параметры из калькулятора — подтвердим наличие материала, посчитаем монтаж и доставку и назовём дату бесплатного замера.</p>
+        </div>
+        <div class="cta-band__actions">
+          <a class="btn btn--cta" href="https://max.ru/u/f9LHodD0cOK7oEsqHyUkn5okw9fewLmfVypkTKyVMCfaS4WWA32MJrAMAd4" target="_blank" rel="noopener">Написать в MAX для бесплатного замера</a>
+          <a class="btn btn--ghost-light" href="catalog.html">Посмотреть материалы</a>
+          <a class="btn btn--ghost-light" href="tel:+79110743258">Позвонить: 8 (911) 074-32-58</a>
+        </div>
+      </div>
+
+      <div class="max-card" style="margin-top:18px">
+        <span class="max-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+          </svg>
+        </span>
+        <span class="max-card__text">
+          <b>Свяжитесь для бесплатного замера</b>
+          <span>Мессенджер MAX · ответим в течение 15 минут в рабочее время</span>
+        </span>
+        <a class="max-card__phone" href="tel:+79110743258">8 (911) 074-32-58</a>
+        <a class="btn btn--dark" href="https://max.ru/u/f9LHodD0cOK7oEsqHyUkn5okw9fewLmfVypkTKyVMCfaS4WWA32MJrAMAd4" target="_blank" rel="noopener">Написать в MAX</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <div class="footer-col">
+        <a class="logo logo--light" href="/" aria-label="Заборы-Ворота 161 — на главную">
+          <span class="logo__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 21V6.5L8 4v17"></path>
+              <path d="M20 21V6.5L16 4v17"></path>
+              <path d="M4 10h16M4 14h16M4 18h16"></path>
+            </svg>
+          </span>
+          <span class="logo__text">
+            <b>Заборы-Ворота 161</b>
+            <span>ЮФО · Ростов · Краснодар</span>
+          </span>
+        </a>
+        <p class="footer-about">
+          Производство и монтаж заборов, ворот и калиток в Ростовской области и Краснодарском крае.
+          3D-сетка, жалюзи, ранчо, линеарные панели, ДПК, МПК.
+        </p>
+        <div class="footer-max">
+          <a class="btn-max" href="https://max.ru/u/f9LHodD0cOK7oEsqHyUkn5okw9fewLmfVypkTKyVMCfaS4WWA32MJrAMAd4" target="_blank" rel="noopener">
+            <span class="btn-max__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+            </span>
+            <span class="btn-max__text">
+              <b>Свяжитесь для бесплатного замера</b>
+              <small>MAX · 8 (911) 074-32-58</small>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Каталог</h3>
+        <ul class="footer-links">
+          <li><a href="3d-setka.html">3D-сетка (Гиттер)</a></li>
+          <li><a href="zabor-zhalyuzi.html">Заборы-жалюзи</a></li>
+          <li><a href="rancho-i-linearnye.html">Ранчо и линеарные</a></li>
+          <li><a href="zabor-dpk.html">Заборы из ДПК</a></li>
+          <li><a href="metallokompozit.html">Заборы из МПК</a></li>
+          <li><a href="catalog.html">Весь каталог</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Компания</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="portfolio.html">Наши работы</a></li>
+          <li><a href="articles.html">Статьи о монтаже</a></li>
+          <li><a href="calculator.html">Калькулятор забора</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+          <li><a href="index.html#partners">Партнёры</a></li>
+          <li><a href="index.html#geography">География доставки</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-col--contacts">
+        <h3>Контакты</h3>
+        <a class="footer-phone" href="tel:+79110743258">
+          <b>8 (911) 074-32-58</b>
+          <span>Ежедневно 8:00–20:00</span>
+        </a>
+        <ul class="footer-links">
+          <li><a href="tel:+79110743258">Позвонить</a></li>
+          <li><a href="contacts.html">Все контакты и 60 городов</a></li>
+          <li><a href="https://max.ru/u/f9LHodD0cOK7oEsqHyUkn5okw9fewLmfVypkTKyVMCfaS4WWA32MJrAMAd4" target="_blank" rel="noopener">MAX — написать</a></li>
+        </ul>
+        <p class="footer-note">
+          Бесплатный замер: Ростов-на-Дону, Таганрог, Батайск, Азов, Новочеркасск.
+          Доставка по ЮФО — 60 городов.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2019–2026 «Заборы-Ворота 161» · https://zabor-vorota161.ru</span>
+      <span>Цены на сайте не являются публичной офертой. <a href="contacts.html">Реквизиты</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="max-float" href="https://max.ru/u/f9LHodD0cOK7oEsqHyUkn5okw9fewLmfVypkTKyVMCfaS4WWA32MJrAMAd4" target="_blank" rel="noopener" aria-label="Свяжитесь для бесплатного замера в мессенджере MAX">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+  </svg>
+  <span class="max-float__label">Бесплатный замер</span>
+</a>
+
+<script src="assets/js/catalog-data.js" defer></script>
+<script src="assets/js/calculator.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
+

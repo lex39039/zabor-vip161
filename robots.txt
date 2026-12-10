@@ -1,0 +1,19 @@
+# robots.txt для https://zabor-vorota161.ru
+# Разрешаем всё: сайт статический, служебных разделов нет.
+
+User-agent: *
+Allow: /
+
+# Служебные файлы проекта на публику не нужны
+Disallow: /*.py$
+Disallow: /_
+
+# Все поисковые системы
+User-agent: Yandex
+Allow: /
+Disallow: /*.py$
+Disallow: /_
+Host: zabor-vorota161.ru
+Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&ref&from
+
+Sitemap: https://zabor-vorota161.ru/sitemap.xml
